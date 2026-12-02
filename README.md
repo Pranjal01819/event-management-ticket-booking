@@ -4,6 +4,8 @@ A simple multi-page event discovery and booking website built using **HTML5 and 
 
 Users can explore events, view event details, book tickets, and get a confirmation page.
 
+**Live Demo:** https://event-management-ticket-booking-kappa.vercel.app
+
 ## Features
 
 * Event discovery homepage
@@ -19,9 +21,11 @@ Users can explore events, view event details, book tickets, and get a confirmati
 
 * HTML5
 * CSS3
+* JavaScript (Vanilla JS)
 * CSS Grid
 * CSS Flexbox
 * Git & GitHub
+* Vercel (deployment)
 
 ## Project Structure
 
@@ -35,8 +39,11 @@ EventFlow/
 ├── confirmation.html
 ├── about.html
 ├── style.css
+├── member2.js
+├── member3.js
+├── member4.js
+├── map_location.jpg
 │
-├── assets/
 └── README.md
 ```
 
